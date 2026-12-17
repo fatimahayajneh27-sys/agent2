@@ -1,0 +1,39 @@
+# jobs.txt
+# ---------------------------------------------------------------
+# 3 job briefs as they would arrive from a hiring manager.
+# Raw, minimal, no formatting. Your job is to turn them into
+# compelling postings that are both structured and engaging.
+#
+# Briefs are separated by --- on its own line.
+# Your script reads this file automatically.
+# Do not modify this file.
+# ---------------------------------------------------------------
+
+Position: Backend Developer
+Team: Infrastructure, 6 engineers
+Contract: Full-time, hybrid (2 days on-site per week)
+Start: ASAP
+Required: Python or Go, REST APIs, basic knowledge of Docker
+Nice to have: Kubernetes, experience with high-traffic systems
+Salary range: competitive, based on experience
+Note: We are rebuilding our data pipeline. The person will own a significant part of it from day one.
+
+---
+
+Position: Brand Designer
+Team: Marketing, reports to Head of Brand
+Contract: Full-time or freelance (open to both)
+Start: Flexible
+Required: Strong portfolio, Figma, experience with brand identity systems
+Nice to have: Motion design, experience in B2B SaaS
+Note: We are refreshing our visual identity this year. Looking for someone who can lead the work, not just execute it.
+
+---
+
+Position: Head of Customer Success
+Team: Leading a team of 5 CSMs
+Contract: Full-time, on-site (Paris)
+Start: Q3
+Required: 5+ years in customer success, experience managing a team, CRM tools, English and French
+Nice to have: Experience in a scaling startup, data-driven approach to retention
+Note: Strategic role. The person will define the CS processes for the next phase of growth.

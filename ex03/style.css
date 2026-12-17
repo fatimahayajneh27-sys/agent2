@@ -1,0 +1,143 @@
+/* ============================================================
+   style.css
+   Job Postings page for Agentic 2x0 - Two Minds, One Voice
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+    --font-serif:  Georgia, "Times New Roman", Times, serif;
+    --font-sans:   "Helvetica Neue", Helvetica, Arial, sans-serif;
+
+    --color-ink:        #1a1a1a;
+    --color-ink-light:  #666666;
+    --color-rule:       #e0e0e0;
+    --color-accent:     #1a6b3c;   /* Green: communications / editorial */
+    --color-accent-soft:#e8f4ed;
+    --color-bg:         #f7f7f5;
+    --color-card-bg:    #ffffff;
+
+    --space-sm:  0.8rem;
+    --space-md:  1.6rem;
+    --space-lg:  3.2rem;
+    --max-width: 800px;
+}
+
+html { font-size: 16px; }
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.site-header {
+    background-color: var(--color-ink);
+    color: #ffffff;
+    padding: var(--space-lg) var(--space-md);
+    text-align: center;
+}
+
+.header-inner { max-width: var(--max-width); margin: 0 auto; }
+
+.publication-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: var(--space-sm);
+}
+
+.publication-name {
+    font-family: var(--font-serif);
+    font-size: 2.8rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.4rem;
+}
+
+.publication-tagline {
+    font-size: 0.9rem;
+    opacity: 0.65;
+    font-style: italic;
+}
+
+/* Layout */
+.container {
+    flex: 1;
+    max-width: var(--max-width);
+    margin: var(--space-lg) auto;
+    padding: 0 var(--space-md);
+    width: 100%;
+}
+
+.postings-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Posting card */
+.posting {
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-rule);
+    border-left: 5px solid var(--color-accent);
+    padding: var(--space-md) var(--space-lg);
+}
+
+.posting-number {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    background-color: var(--color-accent-soft);
+    display: inline-block;
+    padding: 2px 8px;
+    margin-bottom: var(--space-sm);
+}
+
+.posting p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: var(--color-ink);
+    margin-bottom: var(--space-sm);
+}
+
+.posting p:first-of-type {
+    font-size: 1.1rem;
+    font-family: var(--font-serif);
+    font-weight: 500;
+}
+
+.posting p:last-child { margin-bottom: 0; }
+
+/* Empty state */
+.empty-state {
+    text-align: center;
+    color: var(--color-ink-light);
+    font-style: italic;
+    font-size: 0.9rem;
+    padding: var(--space-lg) 0;
+}
+
+/* Footer */
+.site-footer {
+    text-align: center;
+    padding: var(--space-md);
+    border-top: 1px solid var(--color-rule);
+    font-size: 0.7rem;
+    color: var(--color-ink-light);
+    letter-spacing: 0.05em;
+}
+
+@media (max-width: 600px) {
+    .publication-name { font-size: 2rem; }
+    .posting { padding: var(--space-md); }
+}
